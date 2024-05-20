@@ -10,14 +10,14 @@ Similarly, the GetAllProducts() action method of the ProductController class cal
 
 Figure 2
 
-The GetAllCustomers method of the CustomerRepository calls the GenerateCustomerData private method.
+The GetAllCustomers method of the CustomerRepository class calls the GenerateCustomerData private method.
 
 ![image](https://github.com/joydipkanjilal/API_Gateway_Microservices/assets/2444379/a1de11ee-4571-42eb-af9b-c7be127ab2bb)
 
 Figure 3
 
 
-The GetAllProducts method of the ProductRepository calls the GenerateProductData private method.
+The GetAllProducts method of the ProductRepository class calls the GenerateProductData private method.
 
 ![image](https://github.com/joydipkanjilal/API_Gateway_Microservices/assets/2444379/8f37bf13-9ae8-43cf-926c-64a17bce2cd5)
 
